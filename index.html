@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f6fa">
+<title>Theme Switch UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>THEME SWITCH UI UPGRADE</h1>
+    <p>HTML | CSS</p>
+  </header>
+
+  <section class="demo basic-demo" aria-labelledby="basic-title">
+    <h2 id="basic-title">BASIC SWITCH UI</h2>
+    <div class="basic-card">
+      <label class="basic-switch" for="basicTheme" aria-label="Toggle basic theme">
+        <input type="checkbox" id="basicTheme">
+        <span class="basic-track">
+          <span class="basic-knob">
+            <svg class="sun-symbol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1.8v2.1M12 20.1v2.1M1.8 12h2.1M20.1 12h2.1M4.8 4.8l1.5 1.5m11.4 11.4 1.5 1.5m0-14.4-1.5 1.5M6.3 17.7l-1.5 1.5"/></svg>
+            <svg class="moon-symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 15.2A8.7 8.7 0 0 1 8.8 3.6 8.8 8.8 0 1 0 20.4 15.2Z"/></svg>
+          </span>
+        </span>
+      </label>
+    </div>
+  </section>
+
+  <section class="demo premium-demo" aria-labelledby="premium-title">
+    <h2 id="premium-title">PREMIUM SWITCH UI</h2>
+    <div class="premium-card">
+      <div class="premium-switch">
+        <input type="checkbox" id="theme" aria-label="Toggle premium theme">
+        <label class="premium-toggle" for="theme">
+          <div class="blob"></div>
+          <span class="icon sun">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1.5v2.2M12 20.3v2.2M1.5 12h2.2M20.3 12h2.2M4.6 4.6l1.6 1.6m11.6 11.6 1.6 1.6m0-14.8-1.6 1.6M6.2 17.8l-1.6 1.6"/></svg>
+          </span>
+          <span class="icon moon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 15.1A8.8 8.8 0 0 1 8.9 3.5 8.8 8.8 0 1 0 20.5 15.1Z"/></svg>
+          </span>
+          <span class="highlight"></span>
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+
+  <section class="code-panels" aria-label="Code excerpts visible in the video">
+    <div class="code-panel html-panel">
+      <div class="window-bar"><i></i><i></i><i></i><span>HTML</span></div>
+      <pre><code>&lt;div class="premium-switch"&gt;
+  &lt;input type="checkbox" id="theme"&gt;
+  &lt;label class="premium-toggle" for="theme"&gt;
+    &lt;div class="blob"&gt;&lt;/div&gt;
+    &lt;span class="icon sun"&gt;
+      &lt;svg viewBox="0 0 24 24"&gt;&lt;/svg&gt;
+    &lt;/span&gt;
+    &lt;span class="icon moon"&gt;
+      &lt;svg viewBox="0 0 24 24"&gt;&lt;/svg&gt;
+    &lt;/span&gt;
+    &lt;span class="highlight"&gt;&lt;/span&gt;
+  &lt;/label&gt;
+&lt;/div&gt;</code></pre>
+    </div>
+    <div class="code-panel css-panel">
+      <div class="window-bar"><i></i><i></i><i></i><span>CSS</span></div>
+      <pre><code>.premium-toggle {
+  width: 198px;
+  height: 92px;
+  background: linear-gradient(
+    145deg, #f8f8f8, #d9d9d9
+  );
+}
+
+.premium-toggle::before {
+  box-shadow:
+    inset 7px 7px 12px rgba(0,0,0,.16),
+    inset -6px -6px 12px rgba(255,255,255,.9);
+}
+
+.blob {
+  width: 66px;
+  height: 66px;
+  background: linear-gradient(
+    145deg, #ffc85a, #ed8b09
+  );
+  box-shadow: 7px 9px 12px rgba(0,0,0,.25);
+}</code></pre>
+    </div>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
